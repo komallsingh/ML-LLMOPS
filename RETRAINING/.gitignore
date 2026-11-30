@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# MLflow and generated model artifacts
+mlflow.db
+mlruns/
+mlartifacts/
+models/
+reports/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
