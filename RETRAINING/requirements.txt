@@ -1,0 +1,8 @@
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+mlflow>=3.0,<4
+skops>=0.11,<1
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+joblib>=1.4,<2
+pytest>=8,<10

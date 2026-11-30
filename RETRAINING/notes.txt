@@ -1,0 +1,59 @@
+PHASE 1: UNDERSTANDING MODEL-RETRAINING
+- why do models need retraining?
+- training vs retraining vs inference
+- scheduled training vs drift-triggered retraining
+- champion and candidate model concepts
+
+PHASE 2: PREPARE THE RETRAINING PIPELINE
+- understand first existing training pipeline
+- Separate data loading, preprocessing, training, evaluation
+- prepare a repeatable training python script
+- introduce new training data and simulate data changes
+
+PHASE 3: BUILD MODEL EVALUATION AND QUALITY GATES
+- evaluate a newly trained model 
+- test model versioning and rollback
+
+PHASE 4: AUTOMATE RETRAINING USING AIRFLOW
+- airflow architecture and DAGs
+- airflow in mlops infra
+- create a sheduled retraining DAGs
+- connect airflow with S3, RDS, mlflow
+- automate training, evaluation and model registration
+
+PHASE 5: Integrate with production deployment
+PHASE 6: Advanced retraining with drift detection
+- understanding data drift
+- monitor changes in incoming production data
+- measure model performance
+- trigger retraining based on defined conditions
+
+tools/tech required:
+- python + scikit learn
+- mlflow
+- airflow
+- AWS S3: data and model artifacts storage
+- AWS RDS: mlflow backend
+- AWS ECR: container image storage
+- AWS EC2: hosting service'
+- docker: containerization
+- kubernetes: production deployment
+- prometheus + grafana : monitoring
+- ELK: centralized logs
+
+
+==================================================================================
+
+starting with phase 2:
+
+
+
+=======================================================
+
+
+AIRFLOW
+- workflow orchestration platform
+- helps you define a series of task, specify how they depend on each other
+and control when and how they execute
+
+
