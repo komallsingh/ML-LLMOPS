@@ -1,0 +1,58 @@
+LLMOPS
+- engineering discipline of building, deploying, monitoring, evaluation,
+continuously improving powered by LLMs
+
+MLOPS- focuses on managing machine learning effectively
+LLMOPS- extends that lifecycle to application involving LLMs, prompts, RAG, agents, embeddings,
+model APIs
+
+EXPECTATION FROM LLMOPS
+- build production-ready LLM application using APIs, open-source models, RAG
+- version and manage prompts, datasets, models
+- Evaluate LLM outputs for correctness, relevance, hallucination and safety
+- Deploy LLM application using Docker, AWS, Kubernetes
+- MONITOR latency, token-usage, costs, error, user feedback
+- security controls, guardrails, data privacy protection
+- automate evaluation, deployment, and model or prompt through CI/CD
+- build and operate LLM powered agents and multi step workflow
+
+LLMOPS lifecycle and architecture
+1. BUILD- data, prompts, models, rag, agents
+2. TEST AND EVALUATE- datasets, quality-metrics, safety, regression TEST
+3. DEPLOY- CI/CD, docker, cloud, Kubernetes, api gateway
+4. MONITOR & IMPROVE: traces, quality, latency, costs
+5. CONTINUOUS IMPOROVEMENT: fix failures, re-evaluate, imporve prompts
+
+FRONTEND -> API -> LLM WORFLOW -> DATA LAYER -> MODEL LAYER
+
+1. PYTHON, FASTAPI, PYDANTIC, GEMINI-API, LANGCHAIN, LANGGRAPH
+2. EVALUATION AND TESTING: DeepEvals, RAGAS, promptfee, pytest'
+3. tracing and observability: LANGFUSE, LANGSMITH, MLFLOW, Prometheus, Grafana
+4. DATA AND RAG: postgresql, pgvector, Qdrant, Redis, s3
+5. Deployment: docker, github-actions, AWS, ECR, ECS, EC2, Terraform
+6. Security and Goverance: AWS IAM, PIT, guardrails
+
+
+PROJECT IDEAS:
+
+1. PRODUCTION READY LLM API:
+- build a FASTAPI application that uses LLM to summarise docs, classify req and generate structured res
+SKILLS: pydantic, api-validation, retries, rate-limiting, token usage logging, docker
+
+2. ENTERPRISE RAG KNOWLEDGE ASSISTANT:
+- create a chatbot that answer questions from company docs with citations and source references
+SKILLS: langfuse, MLFLOW, ragas, evaluation datasets, traces, token counting
+
+3. AGENTIC CUSTOMER SUPPORT COPILOT:
+- build an agent that searches a knowledge base, checks order info, prepares a response and escalate complex cases for human approval
+SKILLS: LANGGRAPH, Tool calling, state management, retries, human-in-the-loop, agent tracing and tool failure recovery
+
+4. LLMOPS PLATFORM ON AWS:
+- deploy an LLM application with automated evaluation, staged releases, monitoring, 
+security controls and rollback
+SKILLS: AWS ECS, EKS, ECR, S3, CI/CD, Terraform, Prometheus, Grafana
+
+========================================================================================================================================
+
+
+AI SUPPORT COPILOT:
