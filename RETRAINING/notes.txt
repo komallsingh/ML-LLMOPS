@@ -57,3 +57,11 @@ AIRFLOW
 and control when and how they execute
 
 
+
+AIRFLOW ARCHITECHTURE:
+1. DAG FILE: python workflow definitions
+2. DAG PREPROCESSOR: parses DAG files and discovers workflows
+3. SCHEDULER: determine which tasks are ready to Run
+4. EXECUTOR AND TASK WORKER: executes tasks using configure execution env
+5. EXTERNAL SYSTEM: python jobs, databases, spark, aws, apis
+6. METADATA DB: stores workflow definition, metadata, task states, 
